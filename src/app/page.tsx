@@ -1,4 +1,4 @@
-"use client";
+
 import { useTRPC } from "@/trpc/client"
 import { dehydrate, useQuery,HydrationBoundary } from "@tanstack/react-query";
 import { caller, getQueryClient, trpc } from "@/trpc/server";
